@@ -1,0 +1,6 @@
+{
+  "name": "Fur & Co.",
+  "description": "Premium luxury pet grooming salon and wellness experience in Beyoğlu, Istanbul. Tailored styles, organic products, and AI-powered grooming diagnostics.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
